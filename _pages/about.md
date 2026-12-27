@@ -24,12 +24,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome to my website! I am a Financial Economics PhD student at the University of Washington Foster School of Business. I work on asset pricing, asset management and applications of traditional and modern machine learning in finance. I use both empirical and theoretical methods to answer finance and economics questions. 
+I'm a PhD student in Financial Economics at the University of Washington's Foster School of Business. My research is at the intersection of asset pricing, financial intermediation, and machine learning.
 
-I've recently finished an internship at Charles Schwab where I worked as a quantitative analyst in the Capital Markets group. 
-Before my PhD, I've worked as a quantitative researcher and a data scientist. 
+I study how institutional investors and intermediaries shape asset prices, liquidity, and the allocation of capital, combining machine learning and causal inference with economic theory.
 
-I am open to work!
+I recently interned at Charles Schwab as a quantitative analyst in the Capital Markets group. Before my PhD, I worked as a quantitative researcher and data scientist.
 
 <!--  Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
