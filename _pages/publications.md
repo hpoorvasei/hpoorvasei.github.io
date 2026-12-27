@@ -52,7 +52,7 @@ nav_order: 2
 
 
 * **Derivative Trading, Dealer Hedging, and the Informativeness of Stock Prices**<br>
-  sole-authored
+  sole-authored<br>
   *Draft available upon request.*<br>
   <details>
     <summary>Abstract</summary>
