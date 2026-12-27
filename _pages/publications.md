@@ -13,7 +13,7 @@ nav_order: 3
 
 ### Working Papers
 
-* **Investor Similarity and Client Pressure in Corporate Bonds**<br>
+* **Known by Its Holders: Investor Peers and Price Pressure in Corporate Bonds**<br>
   sole-authored<br>
   *Draft coming soon.*<br>
 
