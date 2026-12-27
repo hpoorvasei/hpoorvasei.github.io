@@ -16,7 +16,7 @@ nav_order: 2
 * **<a href="/assets/pdf/draft_FCC_DB.pdf" target="_blank" rel="noopener noreferrer">Clientele Specialization, Stable Capital, and Value in Asset Management</a>** with Robin Yifan Luo
   <details>
     <summary>Abstract</summary>
-    <p>Capital supplied by institutional investors can differ in mobility even within one
+    <p style="text-align: justify;">Capital supplied by institutional investors can differ in mobility even within one
         asset manager. Managers and investors build shared knowledge and governance rou
         tines, which can raise switching costs and lengthen the investment horizon. Separately
         managed accounts (SMAs) make these relationships visible because each fund is a
@@ -37,7 +37,7 @@ nav_order: 2
   *Draft available upon request.*
   <details>
     <summary>Abstract</summary>
-    <p>We study the wholesale funding slope: how much a bank’s wholesale rate rises as
+    <p style="text-align: justify;">We study the wholesale funding slope: how much a bank’s wholesale rate rises as
       it borrows more. This slope is central to the bank lending and deposits channels of
       monetary policy. Using differences in the local deposit markets served by banks as
       an instrument, we show that the slope depends on money-market capacity, the wealth
@@ -51,7 +51,7 @@ nav_order: 2
   *Draft available upon request.*
   <details>
     <summary>Abstract</summary>
-    <p>I study how the market in which noise trading originates affects the informativeness of stock
+    <p style="text-align: justify;">I study how the market in which noise trading originates affects the informativeness of stock
       prices when derivative dealers hedge in the stock market. An informed trader trades a stock and
       a delta-one derivative, a dealer hedges derivative orders in the stock, and risk-averse liquidity
       suppliers clear the stock market. A reallocation of noise trading from the stock to the derivative
