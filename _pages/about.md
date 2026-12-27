@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a PhD student in Financial Economics at the University of Washington's Foster School of Business. My research is at the intersection of asset pricing, financial intermediation, and machine learning.
+Welcome to my website! I'm a PhD student in Financial Economics at the University of Washington's Foster School of Business. My research is at the intersection of asset pricing, financial intermediation, and machine learning.
 
 I study how institutional investors and intermediaries shape asset prices, liquidity, and the allocation of capital, combining machine learning and causal inference with economic theory.
 
