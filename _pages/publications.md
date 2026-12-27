@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /research/
-title: research
+title: Research
 description: 
 nav: true
 nav_order: 3
@@ -13,6 +13,11 @@ nav_order: 3
 
 ### Working Papers
 
+* **Investor Similarity and Client Pressure in Corporate Bonds**<br>
+  sole-authored<br>
+  *Draft coming soon.*<br>
+
+  
 * **<a href="/assets/pdf/draft_FCC_DB.pdf" target="_blank" rel="noopener noreferrer">Clientele Specialization, Stable Capital, and Value in Asset Management</a>**<br>
   with Robin Yifan Luo<br>
   <details>
@@ -33,11 +38,9 @@ nav_order: 3
   </details><br>
 
 
-### Work in Progress
-
 * **Money-Market Capacity and the Wholesale Funding Slope**<br>
   with Germán Gutiérrez and Robin Yifan Luo<br>
-  *Draft available upon request.*<br>
+  *Draft coming soon.*<br>
   <details>
     <summary>Abstract</summary>
     <p>We study the wholesale funding slope: how much a bank’s wholesale rate rises as
@@ -50,6 +53,8 @@ nav_order: 3
       and holds safe assets.</p>
   </details><br>
 
+  
+### Work in Progress
 
 * **Derivative Trading, Dealer Hedging, and the Informativeness of Stock Prices**<br>
   sole-authored<br>
@@ -68,6 +73,12 @@ nav_order: 3
       this composition effect competes with a scale effect, and informativeness falls once inventory
       compensation exceeds a threshold that depends only on the derivative share of noise trading.</p>
   </details><br>
+
+
+### Pre-PhD Research
+
+* **<a href="https://arxiv.org/abs/2011.06693" target="_blank" rel="noopener noreferrer">The Uncertain Shape of Grey Swans: Extreme Value Theory with Uncertain Threshold</a>**<br>
+  with Hamidreza Arian, Azin Sharifi and Shiva Zamani<br>
 
 
 <style>
