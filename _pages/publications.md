@@ -13,7 +13,8 @@ nav_order: 2
 
 ### Working Papers
 
-* **<a href="/assets/pdf/draft_FCC_DB.pdf" target="_blank" rel="noopener noreferrer">Clientele Specialization, Stable Capital, and Value in Asset Management</a>** with Robin Yifan Luo
+* **<a href="/assets/pdf/draft_FCC_DB.pdf" target="_blank" rel="noopener noreferrer">Clientele Specialization, Stable Capital, and Value in Asset Management</a>**<br>
+  with Robin Yifan Luo<br>
   <details>
     <summary>Abstract</summary>
     <p>Capital supplied by institutional investors can differ in mobility even within one
@@ -29,13 +30,14 @@ nav_order: 2
         evidence on net-of-fee alpha. A model of relationship investment and performance
         sensitive capital links investor composition to funding durability and the division of
         value in active management.</p>
-  </details>
+  </details><br>
 
 
 ### Work in Progress
 
-* **Money-Market Capacity and the Wholesale Funding Slope** with Germán Gutiérrez and Robin Yifan Luo
-  *Draft available upon request.*
+* **Money-Market Capacity and the Wholesale Funding Slope**<br>
+  with Germán Gutiérrez and Robin Yifan Luo<br>
+  *Draft available upon request.*<br>
   <details>
     <summary>Abstract</summary>
     <p>We study the wholesale funding slope: how much a bank’s wholesale rate rises as
@@ -46,11 +48,12 @@ nav_order: 2
       wholesale funding costs 5.0 basis points more when capacity is scarce than abundant.
       Monetary transmission through banks depends on how the financial system supplies
       and holds safe assets.</p>
-  </details>
+  </details><br>
 
 
-* **Derivative Trading, Dealer Hedging, and the Informativeness of Stock Prices**
-  *Draft available upon request.*
+* **Derivative Trading, Dealer Hedging, and the Informativeness of Stock Prices**<br>
+  sole-authored
+  *Draft available upon request.*<br>
   <details>
     <summary>Abstract</summary>
     <p>I study how the market in which noise trading originates affects the informativeness of stock
@@ -64,7 +67,7 @@ nav_order: 2
       and vanishes when it observes that flow exactly. When derivative trading instead adds noise,
       this composition effect competes with a scale effect, and informativeness falls once inventory
       compensation exceeds a threshold that depends only on the derivative share of noise trading.</p>
-  </details>
+  </details><br>
 
 
 <style>
