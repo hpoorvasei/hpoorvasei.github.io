@@ -37,7 +37,6 @@ nav_order: 3
         value in active management.</p>
   </details><br>
 
-
 * **Money-Market Capacity and the Wholesale Funding Slope**<br>
   with Germán Gutiérrez and Robin Yifan Luo<br>
   *Draft coming soon.*<br>
